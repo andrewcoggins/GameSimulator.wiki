@@ -7,20 +7,16 @@ simulationDelayTime: ""
 numTotalRuns: ""
 simulation [
 numRuns: ""
- valuation: [
-  distribution: ""
-  generator: [
+  typeDistribution: ""
+  typeGenerator: [
    name: ""
    parameters: []
   ]
- ]
- endowments: [
-  distribution: ""
-  generator: [
+  endowmentDistribution: ""
+  endowmentGenerator: [
    name: ""
    parameters: []
   ]
- ]
  seqmarket: [
    simmarket: [
      marketRules: 
