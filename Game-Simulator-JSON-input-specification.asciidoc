@@ -1,12 +1,14 @@
-**note on specification**: any field denoted by quotation marks ("") is entered as a String exactly once. Any field denoted by brackets ([]) is a nested argument that can be entered once or multiple times. 
+**note on specification**: any field denoted by quotation marks ("") is entered as a String exactly once. Any field denoted by brackets ([]) is a nested argument that can be entered once or multiple times. Any field denoted by  
 ----
 
 name: ""
 startingDelayTime: ""
 simulationDelayTime: ""
 numTotalRuns: ""
+serverPort (optional): ""
 simulation [
 numRuns: ""
+groupSize (optional): ""
   typeDistribution: ""
   typeGenerator: [
    name: ""
