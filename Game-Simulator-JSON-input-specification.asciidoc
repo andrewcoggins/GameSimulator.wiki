@@ -7,8 +7,8 @@ simulationDelayTime: ""
 numTotalRuns: ""
 serverPort (optional): ""
 simulation [
-numRuns: ""
-groupSize (optional): ""
+  numRuns: ""
+  groupSize (optional): ""
   typeDistribution: ""
   typeGenerator: [
    name: ""
